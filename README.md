@@ -19,3 +19,13 @@ Initial ownership equals investment divided by post money value. A $2m investmen
 
 ## Limits
 Fictional ordinary equity, excluding preferences, fees, taxes and follow on investment. Actual terms can change proceeds.
+
+## Research interpretation
+
+**Working view.** Entry ownership and later dilution jointly determine gross exit proceeds.
+
+**Evidence and calculation.** A fictional 2m investment at 8m pre-money buys 20%. A subsequent 25% dilution reduces the stake to 15%, worth 3m at a 20m equity exit.
+
+**Counterargument.** Liquidation preferences, option pools and follow-on capital can change proceeds materially.
+
+**Decision and monitoring.** Request the fully diluted cap table and preference waterfall before underwriting a real return.
