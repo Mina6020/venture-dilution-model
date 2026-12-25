@@ -1,5 +1,14 @@
 # Venture dilution model
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+A 2m investment at 8m pre-money gives 20% initial ownership. A subsequent 25% dilution reduces it to 15%.
+
+[Calculation code](analysis.py)
+
+
 Estimate ownership and gross exit proceeds for an illustrative equity investment.
 
 ## Run
